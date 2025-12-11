@@ -56,9 +56,9 @@ Graph view for your typst notes
 
 ## Example
 
-See [example.typ](example.typ) for how to add support for theorem-type content (definitions, theorems, etc...) and tutorial questions.
+See [0.1.0/example.typ](0.1.0/example.typ) for how to add support for theorem-type content (definitions, theorems, etc...) and tutorial questions.
 
 Generate the graph for the example with:
 ```py
-python graph-gen.py example.typ
+python graph-gen.py 0.1.0/example.typ
 ```
